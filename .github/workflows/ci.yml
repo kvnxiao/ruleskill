@@ -25,7 +25,7 @@ jobs:
       - name: Check formatting
         run: cargo +nightly fmt --all --check
       - name: Check Markdown formatting
-        uses: dprint/check@371a959e3c77f34a76a03d2c50df2e3f2302d016 # v2.6
+        uses: dprint/check@84bad67496489d795764b52b60d0667746b2961f # v2.7
         with:
           dprint-version: "0.57.4"
           cache: true
@@ -82,6 +82,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: EmbarkStudios/cargo-deny-action@3c6349835b2b7b196a839186cb8b78e02f7b5f25 # v2.1.1
+      - uses: EmbarkStudios/cargo-deny-action@bb119f768ea239e765aeaef5769558d4f21213aa # v2.1.5
         with:
           command-arguments: advisories bans sources
